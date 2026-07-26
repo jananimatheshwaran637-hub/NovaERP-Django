@@ -1,58 +1,83 @@
-# User Registration & Login System using Django
+# NovaERP - Django Inventory Management System
 
-## Project Overview
+## 📌 Project Overview
 
-This project is a User Registration and Login System developed as a Full-Stack web application.
+NovaERP is a web-based Enterprise Resource Planning (ERP) and Inventory Management System developed using Django Framework.  
+The system helps businesses manage employees, products, customers, suppliers, purchases, payments, billing, and receipts in a single platform.
 
-The main purpose of this project is to understand how frontend, backend, and database components connect and work together.
+This project provides an organized way to maintain business records and improve daily operations.
 
-## Technologies Used
+---
 
-* Python
-* Django
-* MySQL
-* HTML
-* CSS
-* JavaScript
+## 🚀 Features
 
-## Features
+### 🔐 User Management
+- User Registration and Login
+- Profile Management
+- Change Password
+- Profile Photo Upload
 
-* User Registration
-* User Login Authentication
-* Database Integration
-* Backend Logic using Django
-* User Data Management
-* Complete Workflow Testing
+### 👨‍💼 Employee Management
+- Add Employee
+- Update Employee Details
+- Delete Employee
+- View Employee List
 
-## Project Workflow
+### 🏢 Company Management
+- Company Profile Management
 
-Frontend (HTML, CSS, JavaScript)
-↓
-Django Backend (Python)
-↓
-MySQL Database
+### 📦 Product Management
+- Add Products
+- Update Products
+- Delete Products
+- Product Listing
 
-## What I Learned
+### 👥 Customer Management
+- Add Customers
+- Edit Customer Details
+- Customer List
 
-* Connecting frontend pages with backend functionality
-* Handling user data using Django
-* Connecting Django with MySQL database
-* Understanding application workflow
-* Testing the complete project flow
+### 🚚 Supplier Management
+- Add Suppliers
+- Update Supplier Information
+- Supplier List
 
-## Previous Experience
+### 🛒 Purchase Management
+- Create Purchase Records
+- View Purchase Details
+- Manage Purchase Information
 
-During my college project, I worked with a team to develop a QR Code Based Attendance System. This helped me gain experience in teamwork, collaboration, and building real-world applications.
+### 💳 Payment & Billing
+- Payment Management
+- Generate Bills
+- Receipt Management
+- Print Receipts
 
-Currently, I am improving my skills by developing projects independently and exploring full-stack development.
+### 📊 Reports
+- Business Reports
+- Transaction Overview
 
-## Future Improvements
+---
 
-* Better UI design
-* Enhanced authentication security
-* User profile management
-* Deployment improvements
+## 🛠️ Technologies Used
 
-## Author
+### Frontend
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
 
-[Janani.M]
+### Backend
+- Python
+- Django Framework
+
+### Database
+- MySQL / SQLite
+
+### Tools
+- Visual Studio Code
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
